@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GazeLine: see where people look, in any video</title>
+<meta name="description" content="GazeLine estimates where each person in a video is looking and draws it as a line of light. Trim, frame, track, share. Everything runs on your iPhone, iPad or Mac.">
+<meta name="theme-color" content="#0B0B16">
+<meta property="og:title" content="GazeLine: see where people look">
+<meta property="og:description" content="Gaze lines for your videos and live camera, made on your device.">
+<meta property="og:image" content="https://taipham1803.github.io/eyetracking-releases/assets/og.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<nav class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon.png" alt="">GazeLine</a>
+    <div class="links">
+      <a class="hide-sm" href="#how">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="support/">Support</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <h1>See where people <span class="gold">look</span>.</h1>
+      <p class="lead">GazeLine estimates where each person in a video is looking and draws it as a line of light. When someone looks at someone else, the line lights up.</p>
+      <p><a class="btn" id="store" href="#download">Coming soon on the App Store</a></p>
+      <p class="note">iPhone · iPad · Mac · works offline · nothing leaves your device</p>
+    </div>
+    <div class="art" aria-label="Illustration: two people, a gold line from one person's eyes lands on the other person">
+      <svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg" role="img">
+        <defs>
+          <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+          <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#FFF4DE"/><stop offset=".35" stop-color="#FFBD4A"/><stop offset="1" stop-color="#FF6B3D"/></linearGradient>
+        </defs>
+        <!-- left person, looking right -->
+        <g fill="#2A2A52">
+          <path d="M70 400 C70 300 110 262 170 262 C230 262 268 300 268 400Z"/>
+          <ellipse cx="168" cy="190" rx="62" ry="74"/>
+        </g>
+        <ellipse cx="196" cy="180" rx="11" ry="6" fill="#F3F1EA"/><circle cx="201" cy="180" r="4" fill="#0B0B16"/>
+        <!-- right person, facing camera -->
+        <g fill="#24244A">
+          <path d="M300 400 C300 306 340 270 402 270 C464 270 500 306 500 400Z"/>
+          <ellipse cx="400" cy="196" rx="60" ry="74"/>
+        </g>
+        <ellipse cx="380" cy="186" rx="10" ry="5.5" fill="#F3F1EA"/><circle cx="380" cy="186" r="3.6" fill="#0B0B16"/>
+        <ellipse cx="420" cy="186" rx="10" ry="5.5" fill="#F3F1EA"/><circle cx="420" cy="186" r="3.6" fill="#0B0B16"/>
+        <!-- gaze ray -->
+        <line class="ray" x1="204" y1="180" x2="400" y2="188" stroke="#FFBD4A" stroke-width="10" stroke-linecap="round" filter="url(#glow)" opacity=".7"/>
+        <line class="ray" x1="204" y1="180" x2="400" y2="188" stroke="url(#fade)" stroke-width="3.5" stroke-linecap="round"/>
+        <g class="reticle" stroke="#FF6B3D" stroke-width="2.5" fill="none">
+          <circle cx="400" cy="188" r="13"/><circle cx="400" cy="188" r="3" fill="#FF6B3D"/>
+          <path d="M383 188h-7M417 188h7M400 171v-7M400 205v7"/>
+        </g>
+        <g font-family="Menlo,monospace" font-size="13" font-weight="700">
+          <rect x="106" y="92" width="74" height="24" rx="6" fill="rgba(0,0,0,.55)"/><text x="114" y="109" fill="#FF6B3D">#1 → #2</text>
+          <rect x="340" y="98" width="34" height="24" rx="6" fill="rgba(0,0,0,.55)"/><text x="348" y="115" fill="#FFBD4A">#2</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+</div>
+
+<section id="how" class="band">
+  <div class="wrap center">
+    <h2>Three steps, one minute</h2>
+    <p class="lead">Interviews, podcasts, vlogs, meetings, family videos: if you can see the faces, GazeLine can draw the lines.</p>
+    <div class="steps" style="text-align:left">
+      <div class="card"><div class="num">1</div><h3>Pick a video</h3><p>From your photo library or a file. Watch it right away in the editor.</p></div>
+      <div class="card"><div class="num">2</div><h3>Choose the moment and the frame</h3><p>Drag the ends of the strip to keep only the part you want. Draw a frame around the people to follow. Crop to 9:16, 1:1, 4:5 or 16:9 if you like.</p></div>
+      <div class="card"><div class="num">3</div><h3>Track and share</h3><p>GazeLine adds a line from each person's eyes to where they look, keeps the original sound, and saves a new video you can share.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="center">Made for curious eyes</h2>
+    <div class="feats">
+      <div class="card"><div class="ico">🎬</div><h3>Any video you own</h3><p>Portrait or landscape, phone clips or downloads you have the rights to.</p></div>
+      <div class="card"><div class="ico">📷</div><h3>Live camera</h3><p>Point your camera at people and watch the lines move in real time. Webcam works on Mac.</p></div>
+      <div class="card"><div class="ico">🎯</div><h3>Who looks at whom</h3><p>When a line lands on another face it turns orange and shows who is looking at whom.</p></div>
+      <div class="card"><div class="ico">✂️</div><h3>Trim and crop</h3><p>Keep the five seconds that matter and the people that matter, ready for vertical or square posts.</p></div>
+      <div class="card"><div class="ico">🔋</div><h3>Light and offline</h3><p>Runs on your device, no internet needed. It slows down on its own when your phone gets warm.</p></div>
+      <div class="card"><div class="ico">🔒</div><h3>Private by design</h3><p>No account, no upload, no tracking. Your videos never leave your device.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 class="center">Honest about what it can do</h2>
+    <p class="lead center" style="margin:0 auto">GazeLine gives an <b>estimate</b>, not a measurement. It cannot read minds and it is not a lie detector.</p>
+    <div class="split">
+      <div class="card"><h3>Works best with</h3><ul class="ticks">
+        <li>Clear, well-lit faces</li>
+        <li>People fairly close to the camera, like an interview</li>
+        <li>Faces turned roughly toward the camera</li>
+      </ul></div>
+      <div class="card"><h3>Less accurate with</h3><ul class="ticks warn">
+        <li>Faces far away or very small in the picture</li>
+        <li>People turned sideways or looking away</li>
+        <li>Sunglasses, reflections on glasses, dark scenes</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" class="band">
+  <div class="wrap center">
+    <h2>Your videos stay yours</h2>
+    <p class="lead">Every frame is analyzed on your iPhone, iPad or Mac. GazeLine has no account, no analytics and no ads, and it does not send your videos or camera images anywhere.</p>
+    <p><a href="privacy/">Read the privacy policy</a></p>
+  </div>
+</section>
+
+<section id="download" class="band">
+  <div class="wrap center">
+    <h2>Coming soon</h2>
+    <p class="lead">GazeLine is in the works for iPhone, iPad and Mac. Want to know when it's out, or have an idea? <a href="mailto:codedesigndev@gmail.com?subject=GazeLine">Send me an email</a>.</p>
+    <p><a class="btn" id="store2" href="mailto:codedesigndev@gmail.com?subject=GazeLine">Tell me when it's out</a></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><div>© 2026 Tai Pham</div><div><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></div></div></footer>
+
+<script>
+// Set once the App Store listing is live.
+const APP_ID = "";
+if (APP_ID) for (const id of ["store", "store2"]) {
+  const a = document.getElementById(id);
+  a.href = `https://apps.apple.com/app/id${APP_ID}`;
+  a.textContent = "Download on the App Store";
+}
+</script>
+</body>
+</html>
