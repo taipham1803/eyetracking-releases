@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>GazeLine for Mac</title>
+    <link>https://taipham1803.github.io/eyetracking-releases/</link>
+    <description>Updates for GazeLine downloaded from the website.</description>
+    <language>en</language>
+    <!-- releases: newest first -->
+    <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Sun, 20 Dec 2026 19:09:06 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**GazeLine 1.0 for Mac**
+
+- See where everyone is looking: a line of light from each person's eyes to what they look at.
+- Drop in a video, trim it, frame who to track. Stop any time and continue later.
+- Live camera with real-time lines.
+- Everything runs on your Mac. Your videos are never uploaded.
+- Free to try. GazeLine Pro is a one-time purchase with a licence key that works on up to 3 Macs.]]></description>
+      <enclosure url="https://github.com/taipham1803/eyetracking-releases/releases/download/v1.0.0/GazeLine-1.0.0.dmg" type="application/octet-stream" sparkle:edSignature="nTBgIoR7TzwZfoXo9Wx7LXTtJwyJU5EZ9BT5VcklaeQWmtoM6scmyaYbrRUsRU4gyBHoOH9CqNqJfO1KxXTJBQ==" length="4675173" />
+    </item>
+  </channel>
+</rss>
